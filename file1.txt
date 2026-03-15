@@ -1,2 +1,6 @@
 hello abhi
+<<<<<<< HEAD
 im vishnuuuuuuu
+=======
+im vishnu 
+>>>>>>> feature1
